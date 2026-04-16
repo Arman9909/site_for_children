@@ -1,0 +1,1164 @@
+body.bg-beige {
+    background: #fdf5e7;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Цвет бренда */
+.text-primary-brand {
+    color: #7b4cff;
+}
+.btn-primary-brand {
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    border: none;
+    color: #fff;
+    transition: 0.25s ease;
+    transform: translateY(0);
+}
+
+.btn-primary-brand:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary-brand:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 8px 20px rgba(123, 76, 255, 0.35);
+}
+.btn-outline-primary-brand {
+    border-color: #7b4cff;
+    color: #7b4cff;
+}
+.btn-outline-primary-brand:hover {
+    background: #7b4cff;
+    color: #fff;
+}
+
+/* Навбар */
+.navbar-glass {
+    background: rgba(253, 245, 231, 0.9);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.nav-link {
+    font-weight: 500;
+    position: relative;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    background: #7b4cff;
+    transition: 0.25s;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Hero */
+.hero-title {
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    opacity: 0.85;
+}
+
+.hero-phones {
+    position: relative;
+    height: 320px;
+}
+.hero-phone-card {
+    position: absolute;
+    width: 210px;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+    padding: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-phone-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+
+.hero-phone-1 { top: 10px; left: -10px; }
+.hero-phone-2 { top: 60px; right: -30px; }
+.hero-phone-3 { bottom: -20px; right: 200px; }
+/*.hero-phone-3*/ {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Sections */
+.section-title {
+    font-weight: 800;
+}
+.bg-light-soft {
+    background: #fff7ec;
+}
+
+/* How section */
+.how-list {
+    padding-left: 1.2rem;
+}
+.how-list li {
+    margin-bottom: 1rem;
+}
+
+/* Cards */
+.story-card,
+.shop-card {
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.shop-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+.family-card,
+.how-card {
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+    padding: 32px;
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+}
+.story-reader-card,
+.login-card {
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+.story-img,
+.shop-img {
+    border-radius: 14px;
+    height: 160px;
+}
+.bg-gradient-1 {
+    background: linear-gradient(135deg,#74b9ff,#a29bfe);
+}
+.bg-gradient-2 {
+    background: linear-gradient(135deg,#ff9ff3,#feca57);
+}
+.bg-gradient-3 {
+    background: linear-gradient(135deg,#ff7675,#fdcb6e);
+}
+
+/* Story text */
+.story-text {
+    line-height: 1.7;
+    font-size: 0.98rem;
+}
+
+/* Login */
+.login-illustration {
+    border-radius: 18px;
+    background: #ffeef7;
+}
+.login-card {
+    border-radius: 18px;
+}
+.btn-social {
+    border-radius: 999px;
+    border: none;
+    font-weight: 600;
+}
+.btn-social.google {
+    background: #fff;
+    border: 1px solid #ddd;
+}
+.btn-social.vk {
+    background: #4c75a3;
+    color: #fff;
+}
+.btn-social.fb {
+    background: #1877f2;
+    color: #fff;
+}
+
+/* Forms */
+.family-form .form-control,
+.family-form .form-select {
+    border-radius: 12px;
+}
+.story-preview {
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.06);
+    padding: 20px;
+}
+
+/* Small tweaks */
+footer {
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+section {
+    padding: 100px 0;
+}
+/* HOW SECTION — отдельные карточки */
+.how-item {
+    background: #fffaf3; /* мягкий кремовый */
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    transition: 0.3s ease;
+}
+
+.how-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+.how-item h5 {
+    font-weight: 700;
+    color: #7b4cff; /* фирменный цвет */
+    margin-bottom: 10px;
+}
+
+.how-item p,
+.how-item li {
+    font-size: 0.95rem;
+    color: #5a4a3f;
+    line-height: 1.55;
+}
+
+.how-item ul {
+    padding-left: 18px;
+}
+/* HOW SECTION — карточки */
+.how-card-item {
+    background: #fff4ea; /* мягкий персиковый */
+    border-radius: 22px;
+    padding: 28px 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.how-card-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+/* Кружок с номером */
+.how-number {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #7b4cff;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 16px rgba(123, 76, 255, 0.3);
+}
+
+.how-card-item h5 {
+    font-weight: 700;
+    color: #7b4cff;
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.how-card-item p {
+    font-size: 0.97rem;
+    color: #5a4a3f;
+    line-height: 1.55;
+}
+
+.how-list-colored {
+    padding-left: 20px;
+}
+
+.how-list-colored li {
+    margin-bottom: 6px;
+    color: #6a5a50;
+    font-size: 0.95rem;
+}
+/* HOW BLOCK — стиль как у mySKAZKA */
+.how-block {
+    display: flex;
+    gap: 18px;
+    padding: 26px 28px;
+    border-radius: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+}
+
+.how-block:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+/* Кружок-иконка */
+.how-icon {
+    min-width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #7b4cff;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(123, 76, 255, 0.3);
+}
+
+/* Цветовые варианты (как у mySKAZKA) */
+.how-color-1 { background: #fff4ea; }
+.how-color-2 { background: #f7ecff; }
+.how-color-3 { background: #eaf7ff; }
+.how-color-4 { background: #fff8f2; }
+
+/* Заголовки */
+.how-block h5 {
+    font-weight: 700;
+    color: #7b4cff;
+    margin-bottom: 8px;
+}
+
+/* Текст */
+.how-block p,
+.how-block li {
+    color: #5a4a3f;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.how-list-colored {
+    padding-left: 20px;
+}
+/* Ряд карточек в одну линию */
+.how-row {
+    display: flex;
+    gap: 22px;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+/* Каждая карточка */
+.how-block {
+    flex: 1;
+    background: #fff4ea; /* мягкий персиковый */
+    border-radius: 22px;
+    padding: 26px 24px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Hover эффект */
+.how-block:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+/* КРУЖОК С НОМЕРОМ — яркий, броский */
+.how-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #7b4cff;
+    color: #fff;
+    font-weight: 900;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 16px rgba(123, 76, 255, 0.35);
+}
+
+/* КРУПНЫЕ КРАСИВЫЕ БУКВЫ */
+.how-block h5 {
+    font-size: 1.45rem;
+    font-weight: 900;
+    color: #7b4cff;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+}
+
+/* Текст — более выразительный */
+.how-block p,
+.how-block li {
+    font-size: 1.05rem;
+    color: #4a3f36;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+/* Список */
+.how-list-colored {
+    padding-left: 20px;
+}
+
+.how-list-colored li {
+    margin-bottom: 6px;
+}
+/* Ряд карточек в одну линию */
+.how-row {
+    display: flex;
+    gap: 22px;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+/* Каждая карточка */
+.how-box {
+    flex: 1;
+    background: #fff4ea; /* мягкий персиковый */
+    border-radius: 22px;
+    padding: 26px 24px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Hover эффект */
+.how-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+/* КРУЖОК С НОМЕРОМ — яркий, броский */
+.how-box-number {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #7b4cff;
+    color: #fff;
+    font-weight: 900;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 16px rgba(123, 76, 255, 0.35);
+}
+
+/* КРУПНЫЕ КРАСИВЫЕ БУКВЫ */
+.how-box h4 {
+    font-size: 1.45rem;
+    font-weight: 900;
+    color: #7b4cff;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+}
+
+/* Текст — более выразительный */
+.how-box p,
+.how-box li {
+    font-size: 1.05rem;
+    color: #4a3f36;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+/* Список */
+.how-list-colored {
+    padding-left: 20px;
+}
+
+.how-list-colored li {
+    margin-bottom: 6px;
+}
+.hero-title {
+    font-size: 3.2rem;
+    font-weight: 900;
+    color: #2d1f4f;
+    letter-spacing: -1px;
+    line-height: 1.15;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #4a3f36;
+    max-width: 520px;
+    line-height: 1.55;
+    opacity: 0.9;
+}
+/* Карточка "Медвежонок и кроватолёт" по центру */
+.how-right-card {
+    max-width: 480px;
+    background: #fff7ec; /* цвет твоего сайта */
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    text-align: center; /* текст по центру */
+}
+
+/* Заголовок внутри */
+.how-right-card h5 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #7b4cff;
+    margin-bottom: 12px;
+}
+
+/* Текст */
+.how-right-card p {
+    font-size: 1rem;
+    color: #5a4a3f;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+
+/* Кнопка */
+.how-right-card .btn {
+    font-size: 1.05rem;
+    padding: 12px 20px;
+}
+.family-example-card {
+    background: #fff7ec !important; /* кремовый фон как на сайте */
+    border-radius: 22px !important;
+    padding: 28px 30px !important;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06) !important;
+    border: 1px solid rgba(255,255,255,0.6) !important;
+    backdrop-filter: blur(6px) !important;
+    transition: 0.3s ease !important;
+}
+
+.family-example-card h5 {
+    font-size: 1.45rem !important;
+    font-weight: 900 !important;
+    color: #7b4cff !important;
+    margin-bottom: 12px !important;
+    letter-spacing: -0.5px !important;
+}
+
+.family-example-card p {
+    font-size: 1.05rem !important;
+    color: #4a3f36 !important;
+    line-height: 1.6 !important;
+    font-weight: 500 !important;
+}
+.family-card {
+    background: #fff7ec; /* кремовый фон как у сайта */
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.6);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+}
+
+.family-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+/* Заголовок — цвет меняем */
+.family-card h5 {
+    font-size: 1.45rem;
+    font-weight: 900;
+    color: #7b4cff; /* фиолетовый фирменный */
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+/* Текст */
+.family-card p,
+.family-card li {
+    font-size: 1.05rem;
+    color: #4a3f36;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.family-card ul {
+    padding-left: 20px;
+}
+/* Движение при наведении — как у остальных карточек */
+.family-example-card {
+    transition: 0.3s ease;
+}
+
+.family-example-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+.family-card h5,
+.family-example-card h5 {
+    font-size: 1.55rem;
+    font-weight: 900;
+    color: #ff4f9a; /* новый яркий цвет */
+    letter-spacing: -0.7px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+.family-example-card h5 {
+    font-size: 1.55rem;
+    font-weight: 900;
+    color: #8a4fff !important; /* новый фиолетовый */
+    letter-spacing: -0.7px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+.navbar-brand,
+.logo {
+    font-size: 1.9rem;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #7b4cff, #ff4f9a, #ff8fbf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: logoGradient 4s ease infinite;
+}
+
+/* Анимация перелива */
+@keyframes logoGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.navbar-brand,
+.logo {
+    font-size: 1.25rem; /* стандартный размер Bootstrap — как у тебя было */
+    font-weight: 700;
+    font-style: italic; /* КУРСИВ */
+    letter-spacing: -0.3px;
+
+    /* Переливающийся градиент */
+    background: linear-gradient(90deg, #7b4cff, #ff4f9a, #ff8fbf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: logoGradient 4s ease infinite;
+}
+
+/* Анимация перелива */
+@keyframes logoGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.navbar-brand,
+.logo {
+    font-size: 1.25rem; /* как было */
+    font-weight: 700;
+    font-style: italic; /* курсив */
+    letter-spacing: -0.3px;
+
+    /* Переливающийся градиент */
+    background: linear-gradient(90deg, #7b4cff, #ff4f9a, #ff8fbf);
+    background-size: 300%; /* ВАЖНО — без этого не двигается */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: logoGradient 4s ease infinite;
+}
+
+/* Анимация перелива */
+@keyframes logoGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.store-title {
+    color: #3a1f5d; !important; /* новый фиолетовый */
+    font-weight: 900 !important;
+    letter-spacing: -0.5px !important;
+    text-transform: uppercase !important;
+}
+.hero-phone-card {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    padding: 20px;
+    height: 180px; /* можешь менять */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #fff; /* чтобы текст был читаем */
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* ТВОИ ФОТО */
+.hero-phone-1 {
+    background-image: url("/Users/armanmisakordziyan/Desktop/сайт для детей/img/Соня и луга чудес.png");
+    background-size: cover;
+}
+
+.hero-phone-2 {
+    background-image: url("/Users/armanmisakordziyan/Desktop/сайт для детей/img/Лева и свет между страницами.png");
+    background-size: cover;
+}
+
+.hero-phone-3 {
+    background-image: url("/Users/armanmisakordziyan/Desktop/сайт для детей/img/timka_i_tainy.png");
+    background-size: cover;
+}
+.hero-phone-3 {
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-45%); /* регулируешь положение */
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateX(-45%) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-45%) translateY(0);
+    }
+}
+/* === ОБЩИЙ БЛОК === */
+.wizard {
+    background: #fff7ec;
+    padding: 40px;
+    border-radius: 26px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+    max-width: 680px;
+    margin: auto;
+    font-family: system-ui;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* === ШАГИ === */
+.wizard-steps {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.step {
+    padding: 10px 16px;
+    border-radius: 14px;
+    background: #f3e6d6;
+    color: #7b4cff;
+    font-weight: 700;
+    opacity: 0.5;
+    transition: 0.25s;
+}
+
+.step.active {
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    color: #fff;
+    opacity: 1;
+    box-shadow: 0 6px 16px rgba(123, 76, 255, 0.35);
+}
+
+/* === СТРАНИЦЫ === */
+.wizard-page {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.wizard-page.active {
+    display: block;
+}
+
+/* === ВЫБОР ЖАНРА === */
+.genre-list {
+    display: grid;
+    gap: 16px;
+}
+
+.genre-item {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    border: 1px solid rgba(255,255,255,0.7);
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 600;
+    color: #4a3f36;
+}
+
+.genre-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.10);
+}
+
+.genre-item.selected {
+    border: 2px solid #7b4cff;
+    background: #f4ecff;
+}
+
+/* === ПОЛЯ ВВОДА === */
+.wizard input,
+.wizard textarea,
+.wizard select {
+    border-radius: 14px;
+    border: 1px solid #e6d9c8;
+    padding: 12px 14px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: 0.2s;
+}
+
+.wizard input:focus,
+.wizard textarea:focus,
+.wizard select:focus {
+    border-color: #7b4cff;
+    box-shadow: 0 0 0 3px rgba(123, 76, 255, 0.2);
+}
+
+/* === КНОПКИ === */
+.btn-next,
+.btn-prev,
+.btn-submit {
+    margin-top: 24px;
+    padding: 14px 22px;
+    border-radius: 16px;
+    border: none;
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-next:hover,
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(123, 76, 255, 0.35);
+}
+
+.btn-prev {
+    background: #e8e0d4;
+    color: #4a3f36;
+}
+
+.btn-prev:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+}
+
+/* === РЕЗУЛЬТАТ ЦЕНЫ === */
+.calc-result {
+    margin-top: 24px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #7b4cff;
+    letter-spacing: -1px;
+}
+/* === КАРТОЧКИ ЖАНРОВ — ОБНОВЛЁННЫЙ ДИЗАЙН === */
+.genre-list {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.genre-item {
+    background: #fffdf9;
+    padding: 22px;
+    border-radius: 20px;
+    border: 2px solid #f0e4d6;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 700;
+    color: #4a3f36;
+    text-align: center;
+}
+
+.genre-item:hover {
+    transform: translateY(-4px);
+    border-color: #c8b2ff;
+    box-shadow: 0 16px 40px rgba(123, 76, 255, 0.15);
+}
+
+.genre-item.selected {
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 16px 40px rgba(123, 76, 255, 0.35);
+}
+.wizard {
+    background: #fff7ec;
+    padding: 40px;
+    border-radius: 26px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+    max-width: 720px;
+    margin: auto;
+}
+
+/* Разделитель между шагами */
+.wizard-page {
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.05);
+    border: 1px solid rgba(255,255,255,0.7);
+    margin-top: 20px;
+}
+/* Блок кнопок */
+.wizard-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Кнопки */
+.btn-next,
+.btn-prev,
+.btn-submit {
+    padding: 12px 22px;
+    border-radius: 16px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* Далее */
+.btn-next,
+.btn-submit {
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    color: #fff;
+}
+
+.btn-next:hover,
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(123, 76, 255, 0.35);
+}
+
+/* Назад */
+.btn-prev {
+    background: #e8e0d4;
+    color: #4a3f36;
+}
+
+.btn-prev:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+}
+/* Общий фон шагов */
+.wizard-page {
+    background: #fff7ec; /* кремовый, как сайт */
+    padding: 28px;
+    border-radius: 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.06);
+    margin-top: 20px;
+}
+
+/* Большой красивый блок загрузки */
+.upload-box {
+    background: #fffdf9;
+    padding: 24px;
+    border-radius: 20px;
+    border: 2px solid #f0e4d6;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+}
+
+.upload-input {
+    padding: 14px;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid #e6d9c8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+/* Поля ввода */
+.wizard-page input {
+    border-radius: 16px;
+    border: 1px solid #e6d9c8;
+    padding: 14px 16px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: 0.2s;
+}
+
+.wizard-page input:focus {
+    border-color: #7b4cff;
+    box-shadow: 0 0 0 3px rgba(123, 76, 255, 0.2);
+}
+
+/* Кнопки справа */
+.wizard-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Кнопки */
+.btn-next,
+.btn-prev,
+.btn-submit {
+    padding: 12px 22px;
+    border-radius: 16px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* Далее / Отправить */
+.btn-next,
+.btn-submit {
+    background: linear-gradient(135deg, #7b4cff, #ff6b9c);
+    color: #fff;
+}
+
+.btn-next:hover,
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(123, 76, 255, 0.35);
+}
+
+/* Назад */
+.btn-prev {
+    background: #e8e0d4;
+    color: #4a3f36;
+}
+
+.btn-prev:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.1);
+}
+/* Большой красивый блок */
+.upload-box {
+    background: #fff7ec;
+    padding: 24px;
+    border-radius: 20px;
+    border: 2px solid #f0e4d6;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+}
+
+/* Поле загрузки */
+.upload-area {
+    background: #fffdf9;
+    border: 2px dashed #d8c8b8;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.upload-area:hover {
+    border-color: #b89cff;
+    background: #faf4ff;
+}
+
+.upload-input {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Контейнер превью */
+.preview-container {
+    margin-top: 20px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Превью файла */
+.preview-item {
+    position: relative;
+    width: 110px;
+    height: 110px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border: 2px solid transparent;
+}
+
+/* Галочка / крестик */
+.preview-item.success {
+    border-color: #4caf50;
+}
+
+.preview-item.error {
+    border-color: #e53935;
+}
+
+/* Кнопка удаления */
+.remove-btn {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background: #e53935;
+    color: #fff;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 22px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Превью картинки */
+.preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+

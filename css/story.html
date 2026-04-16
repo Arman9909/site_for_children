@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Echo-ending — Сказка</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-beige">
+
+<nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary-brand" href="index.html">Echo-ending</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="mainMenu">
+            <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-3">
+                <li class="nav-item"><a class="nav-link" href="stories.html">Наши сказки</a></li>
+                <li class="nav-item"><a class="nav-link" href="create-story.html">Сказка для семьи</a></li>
+            </ul>
+        </div>
+        <a href="login.html" class="btn btn-outline-primary-brand rounded-pill px-3">Войти</a>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <a href="stories.html" class="small text-muted text-decoration-none mb-3 d-inline-block">← Назад к списку сказок</a>
+
+    <div class="story-reader-card p-4">
+        <h1 class="fw-bold mb-3" id="storyTitle">Сказка Echo-ending</h1>
+        <p class="small text-muted mb-4" id="storySubtitle">
+            Персональная история для вашего ребёнка и семьи.
+        </p>
+
+        <div id="storyText" class="story-text">
+            <p>
+                В одном уютном доме жила семья, в которой иногда случались ссоры и недопонимания. Но однажды вечером
+                они решили послушать сказку, которая всё изменила…
+            </p>
+            <p>
+                (Здесь может быть реальный текст сказки, подставленный с сервера или из JSON.)
+            </p>
+        </div>
+
+        <div class="mt-4 d-flex flex-wrap gap-2">
+            <button class="btn btn-primary-brand rounded-pill">Слушать аудиоверсию</button>
+            <button class="btn btn-outline-primary-brand rounded-pill">Скачать PDF</button>
+        </div>
+    </div>
+</div>
+
+<footer class="py-4 text-center small text-muted">
+    © Echo-ending, 2025
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
